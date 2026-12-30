@@ -38,6 +38,7 @@ interface Bots {
 	const GOOGLEBOT             = 'Googlebot';
 	const GOOGLEBOT_IMAGE       = 'Googlebot-Image';
 	const GOOGLEBOT_VIDEO       = 'Googlebot-Video';
+	const GOOGLEOTHER           = 'GoogleOther';
 	const GOOGLE_READ_ALOUD     = 'Google-Read-Aloud';
 	const GOOGLE_SAFETY         = 'Google-Safety';
 	const GPTBOT                = 'GPTBot';

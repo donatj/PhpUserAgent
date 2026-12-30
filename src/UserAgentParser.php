@@ -95,6 +95,12 @@ REGEX
 			}
 		}
 
+		if( preg_match('/\(compatible;\s*GoogleOther\)$/i', $u_agent) ) {
+			$browser = 'GoogleOther';
+
+			return $return;
+		}
+
 		preg_match_all(<<<'REGEX'
 %(?P<prev>.)?(?P<browser>Camino|Kindle(\ Fire)?|Firefox|Iceweasel|IceCat|Safari|MSIE|Trident|AppleWebKit|
 TizenBrowser|(?:Headless)?Chrome|YaBrowser|Vivaldi|IEMobile|Opera|OPR|Silk|Midori|(?-i:Edge)|EdgA?|CriOS|UCBrowser|Puffin|
