@@ -257,6 +257,7 @@ Predefined helper constants from `donatj\UserAgent\Bots`
 | `Bots::GOOGLEBOT` |  Googlebot |  
 | `Bots::GOOGLEBOT_IMAGE` |  Googlebot-Image |  
 | `Bots::GOOGLEBOT_VIDEO` |  Googlebot-Video |  
+| `Bots::GOOGLEOTHER` |  GoogleOther |
 | `Bots::GOOGLE_READ_ALOUD` |  Google-Read-Aloud |  
 | `Bots::GOOGLE_SAFETY` |  Google-Safety |  
 | `Bots::GPTBOT` |  GPTBot |  
